@@ -30,6 +30,7 @@ pids
 
 # Firebase service account key
 firebase-service-account.json
+firebase.json
 
 # IDEs and editors
 .vscode/
